@@ -1,4 +1,4 @@
-# Hi, I'm Diana Korsunsky 👋
+# Hi, I'm Diana heller 👋
 
 I'm a **B.Sc. Computer Science graduate** with a strong interest in software development, backend technologies, and building practical software solutions.
 
