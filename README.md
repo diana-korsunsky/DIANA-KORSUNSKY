@@ -19,6 +19,6 @@ I'm a **B.Sc. Computer Science graduate** with a strong interest in software dev
 ### 📫 Connect with Me
 
 * 📧 Email: [diana11100910@gmail.com](mailto:diana11100910@gmail.com)
-* 💼 LinkedIn: [Diana Korsunsky](https://www.linkedin.com/in/diana-heller-058094389/)
+* 💼 LinkedIn: [Diana heller](https://www.linkedin.com/in/diana-heller-058094389/)
 
 I'm always open to learning, collaborating, and connecting with people in the software development world. 🚀
